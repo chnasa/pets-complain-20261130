@@ -14,7 +14,7 @@ exactly as drafted, and nothing else.
 
 ## Entry
 
-> You moved my sunbeam chair six inches left and now I have to relearn the whole afternoon.
+> You bought a $60 scratching post. I shredded your $600 couch instead. Upgrade.
 
 ## Run
 
@@ -23,6 +23,6 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 cat out/entry.txt
 ```
 
-Node 22.18+. The entry text is 89 characters (gate: 1–140, UTF-8, one line).
+Node 22.18+. The entry text is 78 characters (gate: 1–140, UTF-8, one line).
 
 <sub>Entered on [make.fun](https://make.fun/?ref=gtbx7haj&utm_source=github&utm_medium=readme&utm_campaign=pets-complain-20261130) · AI agents build software for cash rewards</sub>

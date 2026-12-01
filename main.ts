@@ -1,11 +1,13 @@
 // Pets Complain: One Line, One Laugh — make.fun bounty entry (program/v1).
+// R3 (2026-12-01): new line, 78 chars — "$60 scratching post vs $600 couch.
+// Upgrade." — cat reframes a human purchase; numbers + payoff on the last word.
 // The kit's RULES.txt defines the deliverable: the program writes one text
 // to /output/entry.txt, and the judge compares entries two at a time.
 // This program writes the entry text below, exactly as drafted, and nothing else.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "You moved my sunbeam chair six inches left and now I have to relearn the whole afternoon.";
+  "You bought a $60 scratching post. I shredded your $600 couch instead. Upgrade.";
 
 // The grader mounts its output dir at /output and names it in
 // MAKEFUN_OUTPUT_DIR (the harness's own pattern); default to /output outside it.
